@@ -1,0 +1,16 @@
+# Install torch and torchaudio separately for the chosen device.
+setuptools>=70,<81
+numpy==2.2.6
+scipy>=1.13,<1.17
+soundfile>=0.12
+matplotlib>=3.8
+einops>=0.8
+librosa==0.11.0
+resampy==0.4.3
+transformers==4.48.3
+speechbrain==1.0.3
+torchmetrics==1.8.2
+requests
+pystoi
+webrtcvad-wheels==2.0.14.post1
+scikit-learn>=1.4,<1.9

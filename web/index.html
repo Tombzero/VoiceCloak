@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoiceCloak / 语音防护实验室</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="wrap top"><b class="brand"><svg viewBox="0 0 40 40" width="36" height="36"><rect width="40" height="40" rx="12" fill="#5748e6"/><path d="M8 17v6m6-11v16m6-21v26m6-20v14m6-11v8" stroke="white" stroke-linecap="round" stroke-width="3"/></svg>VoiceCloak</b>
+<nav><button data-tab="overview" class="active">实验看板</button><button data-tab="newrun">运行实验</button><button data-tab="tasks">任务记录</button></nav>
+<span id="status">读取资源…</span></div></header>
+<main class="wrap">
+<div id="notice" hidden></div>
+<section id="overview">
+<div class="headline"><div><small>VOICE PROTECTION</small><h1>语音防护实验室</h1></div><div class="tools"><select id="job" aria-label="实验记录"></select><button class="primary" id="new">＋ 新建实验</button></div></div>
+<div class="controls"><div id="arms"></div><select id="scope" aria-label="筛选批次"></select><label id="validLabel"><input type="checkbox" id="valid"> 仅原本正常的克隆</label><a id="download" download="scores.csv">↓ 导出 CSV</a></div>
+<div id="meta"></div><div id="stats"></div>
+<div class="grid">
+<article><div class="row"><h2>音频对比</h2><select id="clip" aria-label="样本和种子"></select></div>
+<div id="players"></div><div class="row hint"><span id="audioInfo"></span><span>22.05 kHz</span></div></article>
+<article><div class="row"><h2>克隆结果分布</h2><span class="hint">点击数据点试听</span></div>
+<div id="scatter"></div>
+<div id="legend"></div></article>
+</div>
+<article class="compare"><div class="row"><h2>同一批样本的方法对比</h2><span class="hint">各列按当前筛选统计，音质采用 NISQA 均值</span></div><div id="compare"></div></article>
+<article id="breakdown"><div class="row"><h2>逐样本验证</h2><span class="hint">声纹余弦 &lt; 0.25 且克隆音质 &lt; 3.0 为联合成功</span></div><div id="table"></div></article>
+</section>
+<section id="newrun" hidden>
+<div class="headline"><div><small>REPRODUCE</small><h1>运行实验</h1></div></div>
+<div class="grid"><article><h2>选择实验范围</h2><div id="modes">
+<button data-mode="one" class="selected">单条复现<span>内置录音，1 个种子</span></button>
+<button data-mode="study">验证集复现<span>30 个目标，90 条路径</span></button>
+<button data-mode="full">全量实验<span>LibriTTS 479 条 + VCTK 500 条</span></button>
+<button data-mode="custom">我的录音<span>上传 WAV 或 FLAC，取中间 2 秒</span></button>
+</div>
+<div id="upload" hidden><p>请使用已获授权的 2–60 秒音频，最大 25 MB。文件保存在本机任务目录。无独立注册录音时仅计算音质。</p><input type="file" id="file" accept=".wav,.flac"></div>
+<label id="sampleLabel">配对样本<select id="sample"></select></label>
+<label>防护方法<select id="method"><option value="multi">多样例频谱引导</option><option value="paper">论文基线</option><option value="both">同时运行两种方法</option></select></label>
+<div class="accelerate">
+<div class="row"><h2>GPU 加速</h2><button id="gpuRefresh">检测设备</button></div>
+<div id="gpuInfo" class="hint">检测中…</div>
+<label>优化方式<select id="batch">
+<option value="serial">原始串行 · FP32 对照</option>
+<option value="auto">自动测速 · 按吞吐量选择</option>
+<option value="1">加速单条 · 每批 1 条</option>
+<option value="2">并行 · 每批 2 条</option>
+<option value="4">并行 · 每批 4 条</option>
+<option value="8">并行 · 每批 8 条</option>
+</select></label>
+<p id="strategy"></p>
+<label><input type="checkbox" id="cuda"> 必须使用 CUDA，避免误跑 CPU</label>
+<label id="ampLabel"><input type="checkbox" id="amp"> FP16 混合精度（实验性，仅优化阶段）</label>
+<label id="pilotLabel"><input type="checkbox" id="pilot"> 首批完成后暂停，查看耗时再继续</label>
+</div></article>
+<article class="summary"><h2>本次配置</h2><div id="spec"></div>
+<p id="cost"></p><label id="confirmLabel" hidden><input type="checkbox" id="confirm"> 我已确认算力、存储与长时间运行安排</label>
+<label class="rate">租金单价（元 / 小时，可选）<input type="number" id="price" min="0" step="0.01" placeholder="用于估算剩余费用"></label>
+<p class="hint">任务记录会在首批完成后估算剩余时间及费用。单价只保存在当前浏览器。</p>
+<button class="primary" id="launch">开始运行 →</button><p id="error"></p></article></div></section>
+<section id="tasks" hidden><div class="headline"><div><small>RUN HISTORY</small><h1>任务记录</h1></div><button id="refresh">刷新记录</button></div><div id="list"></div></section>
+<footer>VoiceCloak &nbsp; / &nbsp; DiffVC　　本机处理　 · 　不会将音频上传至外部服务</footer>
+</main><script src="/main.js"></script></body></html>

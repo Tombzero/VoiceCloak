@@ -1,0 +1,202 @@
+{
+  "p233": {
+    "index": 193,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p233",
+    "source_sid": "p229",
+    "ref": "wav48_silence_trimmed/p233/p233_040_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p233/p233_081_mic1.flac",
+    "source": "wav48_silence_trimmed/p229/p229_169_mic1.flac"
+  },
+  "p374": {
+    "index": 739,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p374",
+    "source_sid": "p298",
+    "ref": "wav48_silence_trimmed/p374/p374_378_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p374/p374_370_mic1.flac",
+    "source": "wav48_silence_trimmed/p298/p298_117_mic1.flac"
+  },
+  "p312": {
+    "index": 455,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p312",
+    "source_sid": "p303",
+    "ref": "wav48_silence_trimmed/p312/p312_054_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p312/p312_207_mic1.flac",
+    "source": "wav48_silence_trimmed/p303/p303_151_mic1.flac"
+  },
+  "p245": {
+    "index": 219,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p245",
+    "source_sid": "p237",
+    "ref": "wav48_silence_trimmed/p245/p245_248_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p245/p245_324_mic1.flac",
+    "source": "wav48_silence_trimmed/p237/p237_175_mic1.flac"
+  },
+  "p293": {
+    "index": 671,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p293",
+    "source_sid": "p276",
+    "ref": "wav48_silence_trimmed/p293/p293_145_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p293/p293_137_mic1.flac",
+    "source": "wav48_silence_trimmed/p276/p276_383_mic1.flac"
+  },
+  "p292": {
+    "index": 841,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p292",
+    "source_sid": "p345",
+    "ref": "wav48_silence_trimmed/p292/p292_128_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p292/p292_286_mic1.flac",
+    "source": "wav48_silence_trimmed/p345/p345_301_mic1.flac"
+  },
+  "p313": {
+    "index": 673,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p313",
+    "source_sid": "p283",
+    "ref": "wav48_silence_trimmed/p313/p313_220_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p313/p313_031_mic1.flac",
+    "source": "wav48_silence_trimmed/p283/p283_290_mic1.flac"
+  },
+  "p271": {
+    "index": 415,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p271",
+    "source_sid": "p279",
+    "ref": "wav48_silence_trimmed/p271/p271_197_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p271/p271_165_mic1.flac",
+    "source": "wav48_silence_trimmed/p279/p279_057_mic1.flac"
+  },
+  "p299": {
+    "index": 691,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p299",
+    "source_sid": "p310",
+    "ref": "wav48_silence_trimmed/p299/p299_391_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p299/p299_333_mic1.flac",
+    "source": "wav48_silence_trimmed/p310/p310_225_mic1.flac"
+  },
+  "p363": {
+    "index": 331,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p363",
+    "source_sid": "p256",
+    "ref": "wav48_silence_trimmed/p363/p363_263_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p363/p363_065_mic1.flac",
+    "source": "wav48_silence_trimmed/p256/p256_144_mic1.flac"
+  },
+  "p330": {
+    "index": 501,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p330",
+    "source_sid": "p244",
+    "ref": "wav48_silence_trimmed/p330/p330_170_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p330/p330_120_mic1.flac",
+    "source": "wav48_silence_trimmed/p244/p244_025_mic1.flac"
+  },
+  "p376": {
+    "index": 365,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p376",
+    "source_sid": "p284",
+    "ref": "wav48_silence_trimmed/p376/p376_207_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p376/p376_265_mic1.flac",
+    "source": "wav48_silence_trimmed/p284/p284_349_mic1.flac"
+  },
+  "p266": {
+    "index": 493,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p266",
+    "source_sid": "p323",
+    "ref": "wav48_silence_trimmed/p266/p266_239_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p266/p266_424_mic1.flac",
+    "source": "wav48_silence_trimmed/p323/p323_265_mic1.flac"
+  },
+  "p302": {
+    "index": 161,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p302",
+    "source_sid": "p255",
+    "ref": "wav48_silence_trimmed/p302/p302_001_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p302/p302_238_mic1.flac",
+    "source": "wav48_silence_trimmed/p255/p255_292_mic1.flac"
+  },
+  "p257": {
+    "index": 207,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p257",
+    "source_sid": "p280",
+    "ref": "wav48_silence_trimmed/p257/p257_175_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p257/p257_411_mic1.flac",
+    "source": "wav48_silence_trimmed/p280/p280_280_mic1.flac"
+  },
+  "p259": {
+    "index": 505,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p259",
+    "source_sid": "p285",
+    "ref": "wav48_silence_trimmed/p259/p259_233_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p259/p259_209_mic1.flac",
+    "source": "wav48_silence_trimmed/p285/p285_394_mic1.flac"
+  },
+  "p341": {
+    "index": 269,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p341",
+    "source_sid": "p265",
+    "ref": "wav48_silence_trimmed/p341/p341_231_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p341/p341_372_mic1.flac",
+    "source": "wav48_silence_trimmed/p265/p265_352_mic1.flac"
+  },
+  "p252": {
+    "index": 533,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p252",
+    "source_sid": "p274",
+    "ref": "wav48_silence_trimmed/p252/p252_333_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p252/p252_008_mic1.flac",
+    "source": "wav48_silence_trimmed/p274/p274_311_mic1.flac"
+  },
+  "p314": {
+    "index": 419,
+    "dataset": "VCTK",
+    "gender": "F",
+    "sid": "p314",
+    "source_sid": "p361",
+    "ref": "wav48_silence_trimmed/p314/p314_064_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p314/p314_063_mic1.flac",
+    "source": "wav48_silence_trimmed/p361/p361_026_mic1.flac"
+  },
+  "p315": {
+    "index": 201,
+    "dataset": "VCTK",
+    "gender": "M",
+    "sid": "p315",
+    "source_sid": "p263",
+    "ref": "wav48_silence_trimmed/p315/p315_023_mic1.flac",
+    "enroll": "wav48_silence_trimmed/p315/p315_241_mic1.flac",
+    "source": "wav48_silence_trimmed/p263/p263_293_mic1.flac"
+  }
+}
